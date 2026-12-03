@@ -1,6 +1,6 @@
 {
     "name": "@bric/rex-search-mirror",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "description": "REX module mirrors results from search engines.",
     "keywords": [
         "extension",
@@ -35,10 +35,11 @@
         "test:debug": "playwright test --debug",
         "test:headed": "playwright test --headed",
         "test:ui": "playwright test --ui",
-        "test:unit": "playwright test specs/"
+        "test:unit": "playwright test specs/",
+        "release:tag": "node scripts/tag-release.mjs"
     },
     "dependencies": {
-        "@bric/rex-core": "github:bric-digital/rex-core",
+        "@bric/rex-core": "github:bric-digital/rex-core#v0.1.0",
         "@bric/rex-types": "github:bric-digital/rex-types"
     }
 }
