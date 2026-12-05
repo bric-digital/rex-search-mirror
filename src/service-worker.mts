@@ -1,5 +1,5 @@
 import { REXConfiguration } from '@bric/rex-core/common'
-import rexCorePlugin, { REXServiceWorkerModule } from '@bric/rex-core/service-worker'
+import rexCorePlugin, { REXServiceWorkerModule, registerREXModule } from '@bric/rex-core/service-worker'
 
 interface REXSearchMirrorWorkerConfiguration {
   'url-filters'?: string[]
@@ -132,5 +132,7 @@ class REXSearchMirrorModule extends REXServiceWorkerModule {
 }
 
 const plugin = new REXSearchMirrorModule()
+
+registerREXModule(plugin)
 
 export default plugin
